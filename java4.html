@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="changecolor()">Change color</button>
+    <button onclick="newname()">Change name</button>
+    <p id="car"></p>
+    <script>
+        var x = 10;
+        var array =  [1,2,3,4]
+        var TamzidDitails = {
+            "name": "Kazi Tamzid Hossain",
+            "phone": "+011235543",
+            "email": "random@gamil.com",
+            "grade": "9th",
+            "gender": "Male",
+            "school": "N/A",
+            "timezone": "Asian"
+
+        }
+
+        document.getElementById("car").innerHTML = TamzidDitails.name
+
+        function newname(){
+            var newName = prompt("Enter new name:")
+            TamzidDitails.name = newName
+            document.getElementById("car").innerHTML = TamzidDitails.name
+        }
+
+        function changecolor(){
+            var newcolor = prompt("enter new color")
+            document.body.style.backgroundColor = newcolor
+        }
+        
+    </script>
+</body>
+</html>
